@@ -2,3 +2,5 @@ Django>=6.1,<6.2
 django-cors-headers>=4.9,<5
 Pillow>=12,<13
 psycopg[binary]>=3.2,<4
+gunicorn
+dj-database-url
