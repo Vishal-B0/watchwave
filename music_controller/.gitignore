@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and uploaded files
+*.sqlite3
+*.db
+media/
+
+# Django-generated files
+staticfiles/
+
+# Frontend dependencies and generated output
+frontends/node_modules/
+frontends/dist/
+frontends/.vite/
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
